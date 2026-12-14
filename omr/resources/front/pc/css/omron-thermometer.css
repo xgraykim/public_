@@ -1,0 +1,638 @@
+@CHARSET "UTF-8";
+/* pg-omron-thermometer Common */
+.pg-omron-thermometer {
+}
+
+.pg-omron-thermometer .sub-head-visual {
+	max-width: 1920px;
+	height: 1080px;
+	margin-top: 24px;
+	padding-top: 86px;
+}
+.pg-omron-thermometer .sub-head-visual .video {
+	left: calc(50% - 960px);
+	width: 1920px;
+	height: 1080px;
+	border-radius: 0 0 0px 0px;
+}
+.pg-omron-thermometer .visual-desc-area {
+	position: absolute;
+	top: 0;
+	left: 50%;
+	z-index: 1;
+	margin-left: -720px;
+}
+.pg-omron-thermometer .visual-desc-area strong,
+.pg-omron-thermometer .visual-desc-tit,
+.pg-omron-thermometer .visual-desc,
+.pg-omron-thermometer .visual-desc {
+	color: #fff;
+}
+.pg-omron-thermometer .section {
+	padding-top: 95px;
+	padding-bottom: 95px;
+}
+.pg-omron-thermometer .section-tit {
+	font-size: 56px;
+	line-height: 1.28;
+	color: #000;
+	font-weight: 700;
+}
+.pg-omron-thermometer .section-desc {
+	margin-top: 24px;
+	font-size: 22px;
+	color: #000;
+	line-height: 38px;
+	letter-spacing: -0.05em;
+}
+
+.pg-omron-thermometer .breadcrumb,
+.pg-omron-thermometer .page-head {
+	padding-top: 0;
+	padding-bottom: 0;
+}
+
+/* Section 01 */
+.pg-omron-thermometer .section-01 {
+	position: relative;
+	margin-top: 90px;
+	padding-bottom: 0px;
+}
+.section-01 .section-01-img {
+	position: absolute;
+	top: 0;
+	left: 0;
+	margin-left: -220px;
+	width: 930px;
+	height: 640px;
+	background: url('/resources/front/pc/images/why-omron/omron-thermometer/section-image-02.png') 0 0 / cover no-repeat;
+}
+.section-01-content {
+	padding-left: 100px;
+}
+.section-01 .section-tit__eq {
+	font-size: 56px;
+	font-weight: 500;
+	line-height: 60px;
+}
+.section-01 .section-desc {
+	margin-top: 40px;
+	white-space: nowrap;
+	font-size: 20px;
+	line-height: 35.2px;
+}
+.section-01 .section-desc + .section-desc {
+	margin-top: 35.2px;
+}
+.section-01 .section-ref {
+	margin-top: 40px;
+	white-space: nowrap;
+	font-size: 12px;
+	line-height: 16px;
+}
+
+/* Section 02 */
+.pg-omron-thermometer .section-02 {
+	position: relative;
+	margin-top: 150px;
+	margin-bottom: 150px;
+	height: 1040px;
+}
+.section-02 .section-desc {
+	white-space: nowrap;
+	font-size: 20px;
+	line-height: 35.2px;
+	font-weight: 300;
+	color:#ffffff;
+}
+.section-02 .section-02-img {
+	position: absolute;
+	width: 1740px;
+	height: 640px;
+	background: url('/resources/front/pc/images/why-omron/omron-thermometer/section-02-image.png') 0 0 / cover no-repeat;
+	top: 280px;
+	left: calc(50vw - 870px);
+}
+
+.monitor-certification .tab {
+	padding: 0 384px;
+}
+
+/* Section 03 */
+.pg-omron-thermometer .section-03 {
+	position: relative;
+}
+
+.section-03 .section-03-desc {
+	font-size: 16px;
+	margin-top:20px;
+	margin-left: 40px;
+}
+
+.section-03 .section-03-tab01 {
+	display: flex;
+	flex-direction: row;
+	gap: 40px;
+}
+
+.section-03-tab01 .tab-column {
+	display: flex;
+	flex-direction: column;
+	gap: 32px;
+	margin-top: 40px;
+	width: 700px;
+	padding-left: 40px;
+}
+
+.section-03-tab01 .tab-column .tab-contents {
+	display: flex;
+	flex-direction: row;
+	gap: 20px;
+}
+
+.section-03-tab01 .tab-contents .tab-cont-image {
+	/* width: 173px; */
+	height: 136px;
+	min-width: 173px;
+}
+
+.section-03-tab01 .tab-column .tab-contents .tab-title {
+	font-size: 20px;
+	font-weight: 700;
+	margin-bottom: 20px;
+}
+
+.section-03-tab01 .tab-column .tab-contents .tab-desc {
+	font-size: 16px;
+	font-weight: 400;
+}
+
+.section-03 .section-03-tab02 {
+	display: flex;
+	flex-direction: row;
+	gap: 40px;
+}
+
+.section-03-tab02 .tab-column {
+	display: flex;
+	flex-direction: column;
+	gap: 32px;
+	margin-top: 40px;
+	width: 650px;
+	padding-left: 40px;
+}
+
+.section-03-tab02 .tab-column .tab-desc {
+	font-size: 18px;
+	font-weight: 400;
+}
+
+.section-03-tab02 .tab-column .tab-seconds {
+	display: flex;
+	flex-direction: row;
+	gap: 10px;
+	align-items: center;
+}
+
+.section-03-tab02 .tab-column .tab-seconds .tab-seconds-desc {
+	font-size: 14px;
+	font-weight: 400;
+}
+
+.section-03-tab02 .tab-column .tab-seconds .tab-seconds-desc-blue {
+	font-size: 24px;
+	font-weight: 700;
+	color: #005ebb;
+}
+
+/* Section 04 */
+.pg-omron-thermometer .section-04 {
+	position: relative;
+	height: 780px;
+}
+
+.section-04 .section-04-img {
+	position: absolute;
+	width: 1920px;
+	height: 780px;
+	background: url('/resources/front/pc/images/why-omron/omron-thermometer/section-image-04.png') 0 0 / cover no-repeat;
+	top: 0;
+	left: max(0px, calc(50vw - 960px));
+}
+
+/* Section 05 */
+.pg-omron-thermometer .section-05 {
+	position: relative;
+	height: 1290px;
+}
+
+.section-05 .section-05-img {
+	position: absolute;
+	top: 400px;
+	width: 1440px;
+	height: 707px;
+	background: url('/resources/front/pc/images/why-omron/omron-thermometer/sec05-map.svg') 0 0 / cover no-repeat;
+	top: 400px;
+	left: calc(50vw - 720px);
+}
+
+.sec05-map__list {
+	display: flex;
+	flex-wrap: wrap;
+}
+.sec05-map__item {
+	flex: none;
+	position: absolute;
+	transform: scale(0.6) translateY(40px);
+	opacity: 0;
+	transition: transform .66s .11s cubic-bezier(0.52, 0.16, 0.24, 1),opacity .66s .11s cubic-bezier(0.52, 0.16, 0.24, 1);
+}
+.sec05-map__item+.sec05-map__item {
+	margin-left:5px;
+}
+.sec05-map__item:nth-child(1) {
+	top: 36px;
+	left: 475px;
+	width: 182px;
+}
+.sec05-map__item:nth-child(2) {
+	width: 275px;
+	top: 36px;
+	left: 1061px;
+	--transition-delay:.1s;
+}
+.sec05-map__item:nth-child(3) {
+	width: 297px;
+	top: 275px;
+	left: 83px;
+	--transition-delay: .2s;
+}
+.sec05-map__item:nth-child(4) {
+	width: 215px;
+	top: 316px;
+	left: 833px;
+	--transition-delay: .3s;
+}
+.sec05-map__item__anchor {
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	padding: 60px 50px 50px 60px;
+}
+.sec05-map__item__title {
+	display: block;
+	font-size: 20px;
+	line-height: 30px;
+	font-weight: 700;
+	letter-spacing: -0.04em;
+	font-family: "Noto Sans CJK KR";
+	color: #fff;
+}
+.sec05-map__item__more-contents {
+	position: absolute;
+	right: 50px;
+	bottom: 50px;
+	font-size: 14px;
+	line-height: 24px;
+	font-weight: 600;
+	font-family: "Montserrat";
+	line-height: 26px;
+	color: #fff;
+}
+.sec05-map__item__more-contents:before {
+	content: "";
+	position: absolute;
+	right: 0;
+	bottom: 2px;
+	left: 0;
+	height: 1px;
+	background-color: #fff;
+ }
+.is-motion.sec05-map__title {
+	transform: scale(1) translateX(0);
+	opacity:1;
+}
+.is-motion.sec05-map__list .sec05-map__item {
+	transform: translateY(0);
+	opacity:1;
+}
+
+/* Section 06 */
+.pg-omron-thermometer .section-06 {
+	position: relative;
+	height: auto;
+}
+
+.section-06 .frame2 {
+  display: flex;
+  flex-direction: column;
+  width: 1440px;
+  align-items: center;
+  gap: 80px;
+  position: relative;
+}
+
+.frame2 .div {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.frame2 .div-2 {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.frame2 .text-wrapper-2 {
+  position: relative;
+  width: fit-content;
+  font-family: "Noto Sans KR-Bold", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 56px;
+  text-align: center;
+  letter-spacing: -0.56px;
+  line-height: 72.8px;
+  white-space: nowrap;
+}
+
+.frame2 .p {
+  width: fit-content;
+  color: #ffffff;
+  font-size: 24px;
+  letter-spacing: -0.24px;
+  line-height: 38.4px;
+  white-space: nowrap;
+  position: relative;
+  font-family: "Noto Sans KR-Regular", Helvetica;
+  font-weight: 400;
+}
+
+.section-06 .frame3 {
+  display: flex;
+  flex-wrap: wrap;
+  width: 1440px;
+  align-items: center;
+  gap: 40px 40px;
+  position: relative;
+}
+
+.frame3.is-collapsed .element:nth-child(n + 5) {
+  display: none;
+}
+
+.frame3 .element {
+  position: relative;
+  width: 330px;
+  height: 430px;
+  background-color: #ffffff;
+  border-radius: 90px;
+}
+
+.frame3 .div {
+  width: 293px;
+  align-items: center;
+  gap: 20px;
+  top: 30px;
+  left: 19px;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+.frame3 .div-2 {
+  align-items: center;
+  gap: 16px;
+  align-self: stretch;
+  width: 100%;
+  flex: 0 0 auto;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+.frame3 .date {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 10px;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  flex: 0 0 auto;
+}
+
+.frame3 .text-wrapper {
+  position: relative;
+  flex: 1;
+  margin-top: -1.00px;
+  font-family: "Noto Sans-Light", Helvetica;
+  font-weight: 300;
+  color: #000000;
+  font-size: 24px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 36px;
+}
+
+.frame3 .image {
+  position: relative;
+  width: 293px;
+  height: 180px;
+}
+
+.frame3 .div-3 {
+  width: 229px;
+  align-items: flex-start;
+  flex: 0 0 auto;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+.frame3 .item-name {
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-end;
+  gap: 10px;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  flex: 0 0 auto;
+}
+
+.frame3 .text-wrapper-2 {
+  position: relative;
+  flex: 1;
+  margin-top: -1.00px;
+  font-weight: 500;
+  color: #000000;
+  font-size: 24px;
+  text-align: center;
+  letter-spacing: -1px;
+  line-height: 36px;
+}
+
+.frame3 .description {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 10px;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  flex: 0 0 auto;
+}
+
+.frame3 .text-wrapper-3 {
+  position: relative;
+  align-self: stretch;
+  margin-top: -1.00px;
+  font-family: "Noto Sans KR-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 16px;
+  text-align: center;
+  letter-spacing: -0.16px;
+  line-height: 24px;
+}
+
+.frame3 .p {
+  position: relative;
+  align-self: stretch;
+  font-family: "Noto Sans KR-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 16px;
+  text-align: center;
+  letter-spacing: -0.16px;
+  line-height: 24px;
+}
+
+.frame3 .frame3-wrapper {
+  position: relative;
+  width: 330px;
+  height: 428px;
+  background-color: #ffffff;
+  border-radius: 90px;
+}
+
+.frame3 .rectangle-wrapper {
+  position: relative;
+  width: 293px;
+  height: 180px;
+  margin-top: -12200.00px;
+  margin-left: -18784.00px;
+  background-image: url(./img/rectangle-54911.svg);
+  background-size: 100% 100%;
+}
+
+.frame3 .rectangle {
+  position: absolute;
+  top: 0;
+  left: 4px;
+  width: 289px;
+  height: 180px;
+  aspect-ratio: 1.65;
+}
+
+/* Section 08 */
+.pg-omron-thermometer .section-08 {
+	position: relative;
+	height: 700px;
+	background:#306F95;
+}
+
+.section-08 .history-desc {
+	display: flex;
+	gap: 30px;
+}
+
+.section-08 .tab {
+	padding: 0 584px;
+}
+
+.section-08 .tab:before {
+	content: none;
+}
+
+.section-08 .tab li {
+	border: none;
+	background-color: transparent;
+	color: #999;
+}
+
+.section-08 .tab li + li {
+	margin-left: 46px;
+}
+
+.section-08 .tab li > a {
+	display: inline-block;
+	min-height: auto;
+	padding-top: 0;
+	font-size: 22px;
+	line-height: 1;
+}
+
+.section-08 .tab li.is-active {
+	color: #fff;
+}
+
+.section-08 .tab li.is-active a {
+	padding-bottom: 8px;
+	border-bottom: 3px solid #fff;
+}
+
+.section-08 .tab-cont {
+	margin-top: 40px;
+}
+
+/* Button */
+.list-footer {
+  margin-top: 80px;
+  text-align: center;
+}
+
+.more-btn {
+	display: inline-block;
+	padding: 10px 16px;
+	width: 200px;
+	height: 50px;
+	border-radius: 16px;
+	background: #fff;
+	font-size: 16px;
+	cursor: pointer;
+	background: #ffffff;
+	color: #000000;
+	border: 1px solid #000000;
+}
+
+/* Section 09 */
+.pg-omron-thermometer .section-09 {
+	position: relative;
+	height: 170px;
+	padding-top: 0px;
+	padding-bottom: 0px;
+}
+
+.section-09 .btn-more-info {
+	display: inline-block;
+	height: 50px;
+	margin-top: 60px;
+	padding: 10px 30px 0 30px;
+	border: 1px solid #000;
+	border-radius: 16px;
+	font-weight: 700;
+	font-size: 16px;
+	line-height: 30px;
+	box-sizing: border-box;
+}
